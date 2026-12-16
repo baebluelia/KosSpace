@@ -75,7 +75,7 @@ Langkah-langkah:
 
 1. Buat akun di [Supabase](https://supabase.com/).
 2. Buat proyek Supabase baru.
-3. Siapkan database dan tabel sesuai kebutuhan KosSpace.
+3. Siapkan database dan tabel sesuai kebutuhan KosSpace. Ada di Folder Supabase SQL query
 4. Buka menu **Project Settings → API Keys**.
 5. Salin **Project URL** dan **Publishable Key** milik proyek Supabase kamu sendiri.
 
